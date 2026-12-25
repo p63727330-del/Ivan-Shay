@@ -1,4 +1,4 @@
-import {useEffect,useMemo,useState} from 'react';import{Heart,ArrowUpRight}from'lucide-react';import{QRCodeSVG}from'qrcode.react';import{createClient}from'@supabase/supabase-js';import './index.css';
+import {useEffect,useState} from 'react';import{Heart,ArrowUpRight}from'lucide-react';import{QRCodeSVG}from'qrcode.react';import{createClient}from'@supabase/supabase-js';import './index.css';
 
 
 const supabase=createClient('https://leujymbvzjtuwylwmzob.supabase.co','sb_publishable_xXfl4jIc8tPSQksmYunZWw_3Zm3t4GE');
