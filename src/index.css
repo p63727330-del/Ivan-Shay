@@ -69,3 +69,6 @@
 .datebadge{border-color:#C8D9E5;color:#40566B}
 .pix-key,.donation-box{background:#EAF3F8;border-color:#C8D9E5}
 .donation-options button.active{background:#40566B;border-color:#40566B}
+
+
+.calendar-btn{margin:0 auto 28px;justify-content:center}.event .calendar-btn{background:#F7FBFD;border-color:#F7FBFD;color:#40566B}.event .calendar-btn:hover{background:#DCEAF2}
