@@ -69,24 +69,3 @@
 .datebadge{border-color:#C8D9E5;color:#40566B}
 .pix-key,.donation-box{background:#EAF3F8;border-color:#C8D9E5}
 .donation-options button.active{background:#40566B;border-color:#40566B}
-
-
-/* Destaque da mensagem principal da primeira página */
-.hero .eventname.script{
-  max-width: min(760px, 90vw);
-  margin: 8px auto 14px;
-  color: #263F56;
-  font: 500 clamp(32px, 4.2vw, 48px)/1.18 'Playfair Display', serif;
-  letter-spacing: .01em;
-  text-wrap: balance;
-  text-shadow: 0 1px 0 #F7FBFD88;
-}
-@media(max-width:600px){
-  .hero .eventname.script{
-    max-width: 340px;
-    font-size: clamp(29px, 8vw, 36px);
-    line-height: 1.2;
-    margin: 10px auto 14px;
-    padding: 0 8px;
-  }
-}
