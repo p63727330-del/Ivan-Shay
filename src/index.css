@@ -72,3 +72,5 @@
 
 
 .calendar-btn{margin:0 auto 28px;justify-content:center}.event .calendar-btn{background:#F7FBFD;border-color:#F7FBFD;color:#40566B}.event .calendar-btn:hover{background:#DCEAF2}
+
+.story blockquote{max-width:570px;margin:22px auto 0;padding:0;border:0;color:#60788D;font-size:14px;line-height:1.9;text-align:left}.story blockquote em{font-style:italic}.story .verse-reference{display:block;margin:3px 0 0;color:#71899F;font-size:12px;line-height:1.5;text-align:left}
